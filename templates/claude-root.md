@@ -37,6 +37,7 @@ specified in [docs/global/docs-system.md](docs/global/docs-system.md).
 
 ## Rules for every task
 
+- Write a comment only when necessary: code should speak for itself. If code is unclear without a comment, rewrite the code instead of adding one.
 - {Who commits, e.g. "Never commit, push or stage; the owner reviews the diff and commits."}
 - {A cross-cutting hard rule, one line, with a link to the doc that explains it.}
 

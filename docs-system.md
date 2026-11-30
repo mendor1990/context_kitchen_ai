@@ -161,7 +161,7 @@ max_lines: 800              # optional: a log meant to grow (decisions.md) raise
 | Why X and not Y; anything the owner decided | `decisions.md` |
 | Work not done, a known bug, an unknown, an owner question | `todo.md` |
 | Local setup, ports, data restore; environments and deploy | `development.md` / `deployment.md` |
-| A detail about one function that only matters when reading it | a code comment |
+| A detail about one function that only matters when reading it, and that clearer code could not say | a short code comment |
 | Machine- or person-specific notes (local SDK path) | `development.md` "maintainer machine" section, or `CLAUDE.local.md` |
 | How the user wants the agent to behave, across projects | user memory or `~/.claude/CLAUDE.md` |
 | Secrets, tokens, passwords, personal data | nowhere in docs |
