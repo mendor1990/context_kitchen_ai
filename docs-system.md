@@ -157,7 +157,7 @@ max_lines: 800              # optional: a log meant to grow (decisions.md) raise
 | An exact contract: endpoint, table, enum, route, screen | `<sub>/<reference>.md` |
 | Another team's API contract or a vendor spec, as received | `contracts/<name>.md`, verbatim; where the project differs from it goes in the feature doc |
 | How to check a feature by hand, and which cases pass | `testing/<feature>.md` |
-| A trap and how it was solved: symptom, cause, fix, proof, what did not work | the subproject README's gotchas, or a gotchas doc beside it; the code keeps a one-line comment pointing there |
+| A trap and how it was solved: symptom, cause, fix, proof, what did not work | the subproject README's gotchas, or a gotchas doc beside it |
 | Why X and not Y; anything the owner decided | `decisions.md` |
 | Work not done, a known bug, an unknown, an owner question | `todo.md` |
 | Local setup, ports, data restore; environments and deploy | `development.md` / `deployment.md` |
